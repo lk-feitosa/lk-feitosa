@@ -4,13 +4,14 @@
 
 ---
 
-Hi there! 👋 I'm a curious and driven tech enthusiast with a background in **Systems Analysis and Development (ADS)**.  
-Currently diving deeper into **JavaScript**, **Python**, and **front-end development**.  
+Hi there! 👋 I'm a tech enthusiast with a degree in Systems Analysis and Development (ADS). 
+Currently, my main focus is on the intersection of automation and intelligence, diving deep into the Python and AI ecosystem.
 
-I’m passionate about learning, building, and exploring how things work — whether it’s through web interfaces or behind the scenes with scripts and servers.  
+**Languages:** Python (Focus on AI and Automation) and JavaScript.  
+**AI & Data:** Building models and integrating artificial intelligence APIs.  
+**Infrastructure:** Home Server and self-hosting enthusiast (tinkering with Linux and Docker in my spare time).
 
-Outside of code, I’m a cat lover 🐱, gaming fan 🎮, and a tech explorer always tinkering with new setups.  
-Lately, I’ve been working on building my own **home server** — learning about self-hosting and Linux-based environments as a **home server enthusiast**.
+It's not all about code! My felines: Sirius Black, Sagwa, and Granola 🐱, Gaming fan 🎮, and Fishing 🎣.
 
 <!-- 
 ### ⚡ GitHub Stats
