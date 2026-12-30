@@ -4,15 +4,17 @@
 
 ---
 
-Hi there! 👋 I'm a tech enthusiast with a degree in Systems Analysis and Development (ADS). 
-Currently, my main focus is on the intersection of automation and intelligence, diving deep into the Python and AI ecosystem.
+Olá! 👋 Sou formado em ADS, atualmente Dev Full-Stack/IA. Meu foco é construir produtos SaaS, automações e fluxos multi-agente com Python e ecossistema de IA.
 
-**Languages:** Python (Focus on AI and Automation) and JavaScript.  
-**AI & Data:** Building models and integrating artificial intelligence APIs.  
-**Infrastructure:** Home Server and self-hosting enthusiast (tinkering with Linux and Docker in my spare time).
+**Linguagens & Web:** Python, FastAPI, Node.js, JavaScript, SQL.
+**IA & Dados:** LLMs (GPT, Claude, Gemini, Ollama), Qdrant, Supabase, PostgreSQL.
+**Infra & DevOps:** Docker, Linux (Fedora), Cloudflare, Vercel, Git.
 
-It's not all about code! My felines: Sirius Black, Sagwa, and Granola 🐱, Gaming fan 🎮, and Fishing 🎣.
+**Projetos:** [Solvo MEI](https://solvomei.com.br/) • [ContaCerta](https://contacerta-web.vercel.app/) • [minerva-workspace](https://github.com/lk-feitosa/minerva-workspace) • [painel-agents](https://github.com/lk-feitosa/painel-agents) • [kanban-agents](https://github.com/lk-feitosa/kanban-agents)
 
+Nem tudo é só código! Meus felinos: Sirius Black, Sagwa e Granola 🐱, fã de games 🎮 e pescaria 🎣.
+
+[LinkedIn](https://www.linkedin.com/in/lkfeitosa/) • [GitHub](https://github.com/lk-feitosa) • `lkttsdev@gmail.com`
 <!-- 
 ### ⚡ GitHub Stats
 <p align="center">
